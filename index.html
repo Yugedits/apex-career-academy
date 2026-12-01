@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Career Academy — Board Exams, JEE & NEET Coaching (New Delhi)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navyDark: '#0F172A',
+            navyRoyal: '#1E3A8A',
+            goldAccent: '#D97706',
+            amberWarm: '#F59E0B',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .academic-hero {
+      background-color: #0F172A;
+      background-image:
+        radial-gradient(at 85% 15%, rgba(30, 58, 138, 0.55) 0px, transparent 55%),
+        radial-gradient(at 10% 85%, rgba(217, 119, 6, 0.16) 0px, transparent 50%);
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY TOP NAVIGATION BAR (SHARED WITH LIVE MODE SWITCHER)            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-[#0F172A]/95 backdrop-blur-md border-b border-slate-800 text-white shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+
+      <!-- Brand Logo -->
+      <a href="#" onclick="switchView('public')" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 flex items-center justify-center shadow-md shadow-amber-500/20 group-hover:scale-105 transition">
+          <!-- Academic Graduation Cap SVG -->
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="font-extrabold text-base sm:text-lg tracking-tight block text-white">
+            Apex Career <span class="text-amber-400">Academy</span>
+          </span>
+          <span class="text-[10px] text-slate-400 uppercase tracking-widest block">New Delhi • Est. 2018</span>
+        </div>
+      </a>
+
+      <!-- Desktop Public Nav Links (Hidden when in Dashboard mode) -->
+      <nav id="publicDesktopNav" class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#courses" class="hover:text-amber-400 transition">Courses</a>
+        <a href="#results" class="hover:text-amber-400 transition">Results</a>
+        <a href="#batches" class="hover:text-amber-400 transition">Batches</a>
+        <a href="#book-demo" class="hover:text-amber-400 transition">Book Demo</a>
+      </nav>
+
+      <!-- Right: Public Customer Controls (Default — No Dashboard Button Visible) -->
+      <div id="publicHeaderActions" class="flex items-center gap-2">
+        <a
+          href="https://wa.me/919625064735?text=Namaste%20Apex%20Career%20Academy!%20Mujhe%20new%20batch%20timings%20aur%20free%20demo%20class%20ki%20details%20chahiye."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition"
+        >
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+
+        <a
+          href="#book-demo"
+          class="px-3.5 sm:px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm transition shadow-sm"
+        >
+          Book Free Demo
+        </a>
+
+        <button
+          id="mobileMenuBtn"
+          aria-label="Toggle Menu"
+          class="lg:hidden p-2 rounded-xl bg-slate-800 text-slate-200 hover:bg-slate-700 transition"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Right: Protected Owner Dashboard Controls (Shown ONLY after PIN login) -->
+      <div id="dashboardHeaderActions" class="hidden items-center gap-2">
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs text-slate-300">
+          <span>New Inquiries:</span>
+          <strong id="navPendingBadge" class="text-amber-400">2</strong>
+        </span>
+        <button
+          onclick="switchView('public')"
+          class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs sm:text-sm transition"
+        >
+          View Live Website
+        </button>
+        <button
+          onclick="logoutOwner()"
+          class="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs sm:text-sm transition flex items-center gap-1.5"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <span>Lock</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden bg-slate-900 border-t border-slate-800 px-4 py-3 space-y-2 text-sm">
+      <a href="#courses" onclick="closeMobileNav()" class="block py-2 text-slate-300 hover:text-amber-400">Courses &amp; Fees</a>
+      <a href="#results" onclick="closeMobileNav()" class="block py-2 text-slate-300 hover:text-amber-400">Toppers &amp; Results</a>
+      <a href="#batches" onclick="closeMobileNav()" class="block py-2 text-slate-300 hover:text-amber-400">Batch Timings</a>
+      <a href="#book-demo" onclick="closeMobileNav()" class="block py-2 text-amber-400 font-semibold">Book Free Demo Class</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: PUBLIC COACHING WEBSITE                                       -->
+  <!-- ===================================================================== -->
+  <div id="publicWebsiteView">
+
+    <!-- 1. HERO SECTION -->
+    <section class="academic-hero text-white pt-14 pb-20 sm:pt-20 sm:pb-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            <span>Admissions Open 2026–27 • Sector 12 / Shahdara, New Delhi</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight leading-[1.12]">
+            Build a Strong Foundation for
+            <span class="text-amber-400">Board Exams, JEE &amp; NEET</span>
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+            Personal attention in small batches of <strong>max 20 students</strong>, experienced subject-specialist faculty, and <strong>weekly OMR &amp; subjective tests</strong> with parent progress reports.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a
+              href="#book-demo"
+              class="px-7 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-sm sm:text-base transition shadow-lg shadow-amber-500/20 flex items-center justify-center gap-2"
+            >
+              <span>Book Free Demo Class</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a
+              href="https://wa.me/919625064735?text=Namaste%20Apex%20Career%20Academy!%20Mujhe%20new%20batch%20timings%20aur%20free%20demo%20class%20ki%20details%20chahiye."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-7 py-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base transition flex items-center justify-center gap-2"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Academic Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-slate-800/80 border border-slate-700 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-amber-400">Free 2-Day Demo Pass</p>
+                <h2 class="text-xl font-extrabold text-white mt-0.5">Experience Our Teaching First</h2>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">₹0 Demo</span>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-200">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+                <span>NCERT line-by-line mastery + PYQ practice sheets</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+                <span>Dedicated 1-on-1 doubt counter after every class</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+                <span>Weekly Sunday test marks shared on Parent WhatsApp</span>
+              </li>
+            </ul>
+
+            <div class="pt-2 flex items-center justify-between bg-slate-900/90 rounded-2xl p-4 border border-slate-700/80">
+              <div>
+                <p class="text-xs text-slate-400">Monthly Fees Starting</p>
+                <p class="text-2xl font-black text-white">₹999<span class="text-xs font-medium text-slate-400">/month</span></p>
+              </div>
+              <a href="#courses" class="px-4 py-2.5 rounded-xl bg-white text-slate-900 hover:bg-slate-100 font-bold text-xs transition">
+                View Fees →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. RESULTS & TRUST HIGHLIGHT STRIP -->
+    <section id="results" class="bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+        <div class="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <p class="text-3xl font-black text-[#1E3A8A]">95%+</p>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Board Toppers</p>
+        </div>
+        <div class="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <p class="text-3xl font-black text-slate-900">500+</p>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Students Mentored</p>
+        </div>
+        <div class="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <p class="text-3xl font-black text-amber-600">Max 20</p>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">Students / Batch</p>
+        </div>
+        <div class="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+          <p class="text-3xl font-black text-[#1E3A8A]">Weekly</p>
+          <p class="text-xs sm:text-sm font-semibold text-slate-600 mt-1">OMR &amp; Subjective Tests</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COURSES & TRANSPARENT FEES SECTION -->
+    <section id="courses" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Transparent Monthly Fees</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-black text-slate-900">Our Courses &amp; Programs</h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600">
+          Structured curriculum designed for CBSE/ICSE boards and competitive entrance exams. No hidden annual charges.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- Course 1 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-[#1E3A8A] text-xs font-bold mb-3">Foundation</span>
+            <h3 class="font-extrabold text-lg text-slate-900 leading-snug">Class 9th–10th Foundation</h3>
+            <p class="text-xs text-slate-500 mt-1">Maths &amp; Science (CBSE / ICSE)</p>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-black text-slate-900">₹1,500</span>
+              <span class="text-xs text-slate-500 font-medium">/month</span>
+            </div>
+            <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Complete NCERT + Exemplar</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Weekly Chapter-wise Tests</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Printed Notes &amp; Worksheets</li>
+            </ul>
+          </div>
+          <button
+            onclick="selectCourseAndScroll('Class 9th–10th Foundation (₹1,500/mo)')"
+            class="mt-6 w-full py-3 rounded-xl bg-slate-900 hover:bg-[#1E3A8A] text-white font-bold text-xs sm:text-sm transition"
+          >
+            Book Free Demo
+          </button>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="bg-white rounded-2xl border-2 border-[#1E3A8A] p-6 relative flex flex-col justify-between shadow-lg shadow-blue-900/5">
+          <div class="absolute -top-3 right-5 px-3 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[11px] font-extrabold uppercase">
+            Most Popular
+          </div>
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-[#1E3A8A] text-xs font-bold mb-3">Board Excellence</span>
+            <h3 class="font-extrabold text-lg text-slate-900 leading-snug">Class 11th–12th Science &amp; Commerce</h3>
+            <p class="text-xs text-slate-500 mt-1">PCM / PCB / Accounts &amp; Eco</p>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-black text-[#1E3A8A]">₹2,200</span>
+              <span class="text-xs text-slate-500 font-medium">/month</span>
+            </div>
+            <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Board Answer-Writing Practice</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> 10-Year PYQ &amp; Case Studies</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Dedicated Doubt Sessions</li>
+            </ul>
+          </div>
+          <button
+            onclick="selectCourseAndScroll('Class 11th–12th Science & Commerce (₹2,200/mo)')"
+            class="mt-6 w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm transition"
+          >
+            Book Free Demo →
+          </button>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold mb-3">Competitive</span>
+            <h3 class="font-extrabold text-lg text-slate-900 leading-snug">JEE / NEET Target Foundation</h3>
+            <p class="text-xs text-slate-500 mt-1">Physics, Chemistry, Maths / Bio</p>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-black text-slate-900">₹3,000</span>
+              <span class="text-xs text-slate-500 font-medium">/month</span>
+            </div>
+            <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Daily Practice Problems (DPP)</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Weekly OMR Pattern Mock Tests</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Rank Booster Strategy Mentoring</li>
+            </ul>
+          </div>
+          <button
+            onclick="selectCourseAndScroll('JEE / NEET Target Foundation (₹3,000/mo)')"
+            class="mt-6 w-full py-3 rounded-xl bg-slate-900 hover:bg-[#1E3A8A] text-white font-bold text-xs sm:text-sm transition"
+          >
+            Book Free Demo
+          </button>
+        </div>
+
+        <!-- Course 4 -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 flex flex-col justify-between hover:border-blue-300 hover:shadow-md transition">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold mb-3">Fast-Track</span>
+            <h3 class="font-extrabold text-lg text-slate-900 leading-snug">Board Crash Course &amp; Test Series</h3>
+            <p class="text-xs text-slate-500 mt-1">Class 10th &amp; 12th Revision</p>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-black text-slate-900">₹999</span>
+              <span class="text-xs text-slate-500 font-medium">/month</span>
+            </div>
+            <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Full Syllabus Quick Revision</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> 15 Full-Length Sample Papers</li>
+              <li class="flex items-start gap-2"><span class="text-amber-600 font-bold">✓</span> Paper Presentation Feedback</li>
+            </ul>
+          </div>
+          <button
+            onclick="selectCourseAndScroll('Board Crash Course & Test Series (₹999/mo)')"
+            class="mt-6 w-full py-3 rounded-xl bg-slate-900 hover:bg-[#1E3A8A] text-white font-bold text-xs sm:text-sm transition"
+          >
+            Book Free Demo
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BATCH TIMINGS SCHEDULE -->
+    <section id="batches" class="py-16 px-4 sm:px-6 lg:px-8 bg-white border-y border-slate-200">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-wider text-[#1E3A8A]">Mon – Sat Schedule</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-black text-slate-900">Morning &amp; Evening Batch Timings</h2>
+          <p class="mt-2 text-sm text-slate-600">Small batches of max 20 students ensure every child's doubts are solved in class.</p>
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-2xs">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-900 text-white text-xs uppercase tracking-wider">
+                <th class="py-3.5 px-5">Course / Class</th>
+                <th class="py-3.5 px-4">Batch Shift</th>
+                <th class="py-3.5 px-4">Timings (Mon–Sat)</th>
+                <th class="py-3.5 px-5 text-right">Seat Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 text-sm bg-white">
+              <tr class="hover:bg-slate-50">
+                <td class="py-3.5 px-5 font-bold text-slate-900">Class 9th–10th Foundation</td>
+                <td class="py-3.5 px-4 text-slate-600">Evening Batch</td>
+                <td class="py-3.5 px-4 font-semibold text-slate-800">4:00 PM – 6:00 PM</td>
+                <td class="py-3.5 px-5 text-right">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">6 Seats Left</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3.5 px-5 font-bold text-slate-900">Class 11th–12th Science &amp; Comm.</td>
+                <td class="py-3.5 px-4 text-slate-600">Morning / Evening</td>
+                <td class="py-3.5 px-4 font-semibold text-slate-800">7:00 AM – 9:00 AM / 5:00 PM – 7:00 PM</td>
+                <td class="py-3.5 px-5 text-right">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">Filling Fast (4 Left)</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3.5 px-5 font-bold text-slate-900">JEE / NEET Target Foundation</td>
+                <td class="py-3.5 px-4 text-slate-600">Evening Batch</td>
+                <td class="py-3.5 px-4 font-semibold text-slate-800">6:00 PM – 8:30 PM</td>
+                <td class="py-3.5 px-5 text-right">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Open (8 Seats)</span>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-50">
+                <td class="py-3.5 px-5 font-bold text-slate-900">Board Crash Course &amp; Test Series</td>
+                <td class="py-3.5 px-4 text-slate-600">Morning + Sunday Test</td>
+                <td class="py-3.5 px-4 font-semibold text-slate-800">8:00 AM – 10:00 AM</td>
+                <td class="py-3.5 px-5 text-right">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Admissions Open</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. STUDENT & PARENT TESTIMONIALS -->
+    <section class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Trusted By Delhi Families</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-black text-slate-900">Student &amp; Parent Reviews</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-amber-500 text-sm tracking-widest">★★★★★</span>
+            <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-[#1E3A8A] text-xs font-bold">97.4% CBSE Class 12</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            "Physics and Maths used to scare me in Class 11. At Apex Career Academy, the small batch size meant sir checked my answer sheet personally every week. Scored 98 in Maths!"
+          </p>
+          <div class="pt-3 border-t border-slate-100">
+            <p class="font-bold text-sm text-slate-900">Riya Malhotra</p>
+            <p class="text-xs text-slate-500">Class 12 Science Topper • Shahdara</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-amber-500 text-sm tracking-widest">★★★★★</span>
+            <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">96.2% CBSE Class 10</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            "The weekly Sunday tests and NCERT exemplar worksheets made board exams feel super easy. Teachers explain every concept from zero level without rushing."
+          </p>
+          <div class="pt-3 border-t border-slate-100">
+            <p class="font-bold text-sm text-slate-900">Devansh Aggarwal</p>
+            <p class="text-xs text-slate-500">Class 10 Foundation Batch • Sector 12</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-amber-500 text-sm tracking-widest">★★★★★</span>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 text-xs font-bold">Parent Review</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            "As a parent, what I appreciate most is getting my son's test marks and attendance update directly on WhatsApp. Very disciplined environment and reasonable monthly fees."
+          </p>
+          <div class="pt-3 border-t border-slate-100">
+            <p class="font-bold text-sm text-slate-900">Mrs. Sunita Sharma</p>
+            <p class="text-xs text-slate-500">Mother of Class 11 NEET Student</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. INTERACTIVE 'BOOK FREE DEMO CLASS' FORM + LOCATION -->
+    <section id="book-demo" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Booking Form Card -->
+        <div class="lg:col-span-7 bg-white text-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Free 2-Day Demo Registration</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-black text-slate-900">Book Free Demo Class</h2>
+          <p class="mt-2 text-sm text-slate-600">
+            Submit your details below. Your inquiry is instantly logged in our Director Dashboard for quick batch confirmation.
+          </p>
+
+          <form id="demoBookingForm" class="mt-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="demoStudentName" class="block text-xs font-semibold text-slate-700 mb-1.5">Student Name *</label>
+                <input
+                  type="text"
+                  id="demoStudentName"
+                  required
+                  placeholder="e.g., Aarav Sharma"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-[#1E3A8A] focus:ring-2 focus:ring-blue-900/15"
+                />
+              </div>
+              <div>
+                <label for="demoPhone" class="block text-xs font-semibold text-slate-700 mb-1.5">Parent / Student WhatsApp Number *</label>
+                <input
+                  type="tel"
+                  id="demoPhone"
+                  required
+                  placeholder="e.g., 98112 34567"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-[#1E3A8A] focus:ring-2 focus:ring-blue-900/15"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="demoCourse" class="block text-xs font-semibold text-slate-700 mb-1.5">Select Course / Class</label>
+                <select
+                  id="demoCourse"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-[#1E3A8A]"
+                >
+                  <option value="Class 9th–10th Foundation (₹1,500/mo)">Class 9th–10th Foundation (₹1,500/mo)</option>
+                  <option value="Class 11th–12th Science & Commerce (₹2,200/mo)">Class 11th–12th Science &amp; Commerce (₹2,200/mo)</option>
+                  <option value="JEE / NEET Target Foundation (₹3,000/mo)">JEE / NEET Target Foundation (₹3,000/mo)</option>
+                  <option value="Board Crash Course & Test Series (₹999/mo)">Board Crash Course &amp; Test Series (₹999/mo)</option>
+                </select>
+              </div>
+              <div>
+                <label for="demoBatch" class="block text-xs font-semibold text-slate-700 mb-1.5">Preferred Batch</label>
+                <select
+                  id="demoBatch"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-[#1E3A8A]"
+                >
+                  <option value="Evening Batch">Evening Batch (4:00 PM – 8:30 PM)</option>
+                  <option value="Morning Batch">Morning Batch (7:00 AM – 10:00 AM)</option>
+                </select>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full py-4 rounded-xl bg-[#1E3A8A] hover:bg-blue-900 text-white font-extrabold text-sm sm:text-base transition shadow-lg shadow-blue-900/20"
+            >
+              Confirm Free Demo Seat
+            </button>
+          </form>
+
+          <!-- Clean Confirmation Banner with 1-Click WhatsApp -->
+          <div id="demoConfirmBanner" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 space-y-3">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold shrink-0">✓</div>
+              <div>
+                <h3 class="font-bold text-emerald-900 text-sm sm:text-base">Demo Class Request Saved!</h3>
+                <p id="demoConfirmSummary" class="text-xs sm:text-sm text-emerald-800 mt-0.5"></p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2.5 pt-1">
+              <a
+                id="demoConfirmWaBtn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm transition inline-flex items-center gap-2"
+              >
+                <span>📲 Confirm on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. LOCATION & TIMINGS CARD -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-slate-800/80 border border-slate-700 rounded-3xl p-6 space-y-4">
+            <h3 class="font-bold text-lg text-white flex items-center gap-2">
+              <span class="text-amber-400">📍</span> Visit Apex Career Academy
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              2nd Floor, Vidya Bhawan Complex, Main Market, Sector 12 / Shahdara, New Delhi — 110032
+            </p>
+            <div class="space-y-2 text-sm pt-2 border-t border-slate-700">
+              <div class="flex justify-between">
+                <span class="text-slate-400">Institute Timings</span>
+                <span class="font-bold text-amber-400">7:00 AM – 8:30 PM</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Counseling Desk</span>
+                <span class="font-semibold text-white">Mon – Sat (10 AM – 7 PM)</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="text-slate-400">Helpline / WhatsApp</span>
+                <a href="tel:+919625064735" class="font-bold text-white hover:text-amber-400">+91 96250 64735</a>
+              </div>
+            </div>
+            <a
+              href="https://maps.google.com/?q=Shahdara+New+Delhi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block relative h-32 rounded-2xl bg-slate-900 border border-slate-700 hover:border-amber-400 transition overflow-hidden flex flex-col items-center justify-center text-center p-4 group"
+            >
+              <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#F59E0B_1.2px,transparent_1.2px)] [background-size:16px_16px]"></div>
+              <span class="relative z-10 text-2xl group-hover:scale-110 transition">📍</span>
+              <span class="relative z-10 text-xs font-bold text-white mt-1">Main Market, Sector 12 / Shahdara, New Delhi</span>
+              <span class="relative z-10 text-[11px] font-semibold text-amber-400 underline mt-0.5">Get Directions on Google Maps →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 py-8 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+        <div>
+          <span class="font-extrabold text-white">Apex Career <span class="text-amber-400">Academy</span></span>
+          <span class="ml-2">• New Delhi</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <span>© <span id="footerYear"></span> All Rights Reserved</span>
+          <!-- Discreet Staff Login Trigger (Protected by PIN) -->
+          <button
+            onclick="requestOwnerDashboard()"
+            class="text-slate-500 hover:text-slate-300 transition inline-flex items-center gap-1 text-xs"
+            title="Director / Staff Access"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+            <span>Staff Login</span>
+          </button>
+        </div>
+      </div>
+      <p class="text-center text-xs pb-4">Designed by Creativora AI</p>
+    </footer>
+
+    <!-- FLOATING WHATSAPP CHAT BUTTON -->
+    <a
+      href="https://wa.me/919625064735?text=Namaste%20Apex%20Career%20Academy!%20Mujhe%20admission%20aur%20demo%20class%20ki%20jankari%20chahiye."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+      class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition hover:scale-105"
+    >
+      <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- OWNER PIN LOGIN MODAL (PROTECTS DASHBOARD FROM STUDENTS & PARENTS)    -->
+  <!-- ===================================================================== -->
+  <div id="ownerLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/70 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl border border-slate-200 w-full max-w-sm shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <h2 class="font-bold text-sm sm:text-base text-amber-400">Director / Staff Login</h2>
+        </div>
+        <button onclick="closeOwnerLoginModal()" class="text-slate-400 hover:text-white text-lg font-bold">✕</button>
+      </div>
+      <form id="ownerLoginForm" class="p-6 space-y-4">
+        <p class="text-xs text-slate-600 leading-relaxed">
+          Authorized academy staff only. Enter your secret PIN to manage admissions, demo leads, and monthly fees.
+        </p>
+        <div>
+          <label for="ownerPinInput" class="block text-xs font-bold text-slate-700 mb-1.5">Enter Secret PIN</label>
+          <input
+            type="password"
+            id="ownerPinInput"
+            inputmode="numeric"
+            autocomplete="off"
+            required
+            placeholder="••••"
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 text-center text-lg font-bold tracking-[0.4em] focus:outline-none focus:border-[#1E3A8A] focus:ring-2 focus:ring-blue-900/20"
+          />
+          <p id="ownerLoginError" class="hidden mt-2 text-xs font-semibold text-rose-600">
+            Incorrect PIN. Access denied.
+          </p>
+        </div>
+        <div class="flex items-center justify-end gap-2 pt-2">
+          <button type="button" onclick="closeOwnerLoginModal()" class="px-4 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50">
+            Cancel
+          </button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#1E3A8A] hover:bg-blue-900 text-white text-xs font-bold transition">
+            Unlock Dashboard
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-slate-900 text-white px-5 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5">
+    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+    <span id="toastText">Saved!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODULAR JAVASCRIPT APPLICATION LOGIC                                  -->
+  <!-- ===================================================================== -->
+  <script>
+    const STORAGE_KEY = 'apex_academy_crm_v1';
+    const ACADEMY_WHATSAPP = '919625064735';
+    const OWNER_PIN = '1234'; // <-- Change this to your secret Director PIN
+    const AUTH_SESSION_KEY = 'apex_academy_owner_auth';
+
+    // Pre-populated 6 realistic Indian student & inquiry records
+    const DEFAULT_RECORDS = [
+      { id: 'st-1', name: 'Aarav Sharma', phone: '98112 34567', course: 'Class 11th–12th Science & Commerce', batch: 'Evening Batch', fee: 2200, status: 'Active (Paid)' },
+      { id: 'st-2', name: 'Priya Verma', phone: '98710 45678', course: 'JEE / NEET Target Foundation', batch: 'Evening Batch', fee: 3000, status: 'Active (Paid)' },
+      { id: 'st-3', name: 'Rohan Gupta', phone: '99102 56789', course: 'Class 9th–10th Foundation', batch: 'Evening Batch', fee: 1500, status: 'Fee Pending' },
+      { id: 'st-4', name: 'Ananya Singh', phone: '98188 67890', course: 'Class 11th–12th Science & Commerce', batch: 'Morning Batch', fee: 2200, status: 'Demo Inquiry' },
+      { id: 'st-5', name: 'Kabir Yadav', phone: '97114 78901', course: 'Board Crash Course & Test Series', batch: 'Morning Batch', fee: 999, status: 'Fee Pending' },
+      { id: 'st-6', name: 'Sneha Tiwari', phone: '98991 89012', course: 'JEE / NEET Target Foundation', batch: 'Evening Batch', fee: 3000, status: 'Demo Inquiry' }
+    ];
+
+    let records = [];
+    let currentFilter = 'All';
+    let currentSearch = '';
+    let toastTimer = null;
+
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+    // Load & Save localStorage
+    // Owner Authentication & Protected View Mode Switcher ('public' | 'dashboard')
+    function isOwnerAuthenticated() {
+      try {
+        return sessionStorage.getItem(AUTH_SESSION_KEY) === 'true';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function requestOwnerDashboard() {
+      if (isOwnerAuthenticated()) {
+        switchView('dashboard');
+      } else {
+        openOwnerLoginModal();
+      }
+    }
+
+    const ownerLoginModal = document.getElementById('ownerLoginModal');
+    function openOwnerLoginModal() {
+      document.getElementById('ownerLoginError').classList.add('hidden');
+      document.getElementById('ownerPinInput').value = '';
+      ownerLoginModal.classList.remove('hidden');
+      ownerLoginModal.classList.add('flex');
+      document.getElementById('ownerPinInput').focus();
+    }
+
+    function closeOwnerLoginModal() {
+      ownerLoginModal.classList.add('hidden');
+      ownerLoginModal.classList.remove('flex');
+    }
+
+    ownerLoginModal.addEventListener('click', (e) => {
+      if (e.target === ownerLoginModal) closeOwnerLoginModal();
+    });
+
+    document.getElementById('ownerLoginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const enteredPin = document.getElementById('ownerPinInput').value.trim();
+      if (enteredPin === OWNER_PIN) {
+        try {
+          sessionStorage.setItem(AUTH_SESSION_KEY, 'true');
+        } catch (err) {}
+        closeOwnerLoginModal();
+        switchView('dashboard');
+        showToast('Director Dashboard unlocked!');
+      } else {
+        document.getElementById('ownerLoginError').classList.remove('hidden');
+        document.getElementById('ownerPinInput').value = '';
+        document.getElementById('ownerPinInput').focus();
+      }
+    });
+
+    function logoutOwner() {
+      try {
+        sessionStorage.removeItem(AUTH_SESSION_KEY);
+      } catch (err) {}
+      if (window.location.hash === '#owner') {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+      switchView('public');
+      showToast('Director Dashboard locked safely.');
+    }
+
+    function switchView(mode) {
+      if (mode === 'dashboard' && !isOwnerAuthenticated()) {
+        openOwnerLoginModal();
+        return;
+      }
+
+      const pubView = document.getElementById('publicWebsiteView');
+      const dashView = document.getElementById('ownerDashboardView');
+      const pubNav = document.getElementById('publicDesktopNav');
+      const pubActions = document.getElementById('publicHeaderActions');
+      const dashActions = document.getElementById('dashboardHeaderActions');
+
+      if (mode === 'dashboard') {
+        pubView.classList.add('hidden');
+        dashView.classList.remove('hidden');
+        pubNav.classList.add('lg:hidden');
+        pubActions.classList.add('hidden');
+        dashActions.classList.remove('hidden');
+        dashActions.classList.add('flex');
+        renderDashboard();
+      } else {
+        dashView.classList.add('hidden');
+        pubView.classList.remove('hidden');
+        pubNav.classList.remove('lg:hidden');
+        pubActions.classList.remove('hidden');
+        dashActions.classList.add('hidden');
+        dashActions.classList.remove('flex');
+      }
+      closeMobileNav();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Course Card 'Book Free Demo' -> Auto-select & Scroll
+    function selectCourseAndScroll(courseOptionValue) {
+      const sel = document.getElementById('demoCourse');
+      sel.value = courseOptionValue;
+      document.getElementById('book-demo').scrollIntoView({ behavior: 'smooth' });
+      document.getElementById('demoStudentName').focus();
+    }
+
+    // Public Form Submission -> Save to localStorage & Show Confirmation
+    document.getElementById('demoBookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('demoStudentName').value.trim();
+      const phone = document.getElementById('demoPhone').value.trim();
+      const courseRaw = document.getElementById('demoCourse').value;
+      const batch = document.getElementById('demoBatch').value;
+      if (!name || !phone) return;
+
+      const parsed = parseCourseFee(courseRaw);
+      const newEntry = {
+        id: 'st-' + Date.now(),
+        name,
+        phone,
+        course: parsed.name,
+        batch,
+        fee: parsed.fee,
+        status: 'Demo Inquiry'
+      };
+
+      records.unshift(newEntry);
+      saveRecords();
+      updateBadgesAndKPIs();
+
+      // Pre-filled Hinglish WhatsApp confirmation
+      const waMsg = `Namaste Apex Career Academy! Main ${name} (${phone}) hoon. Maine website par "${parsed.name}" (${batch}) ke liye Free Demo Class book ki hai. Please kal ki class timing confirm kar dijiye.`;
+      document.getElementById('demoConfirmSummary').textContent = `Thank you ${name}! Your demo request for ${parsed.name} (${batch}) is saved.`;
+      document.getElementById('demoConfirmWaBtn').href = `https://wa.me/${ACADEMY_WHATSAPP}?text=${encodeURIComponent(waMsg)}`;
+      document.getElementById('demoConfirmBanner').classList.remove('hidden');
+
+      e.target.reset();
+      showToast('Demo request submitted! Tap WhatsApp to confirm.');
+    });
+
+    // Update KPI Cards & Top Navbar Pending Badge
+    function updateBadgesAndKPIs() {
+      const inquiries = records.filter(r => r.status === 'Demo Inquiry');
+      const enrolled = records.filter(r => r.status !== 'Demo Inquiry');
+      const paidSum = records.filter(r => r.status === 'Active (Paid)').reduce((s, r) => s + Number(r.fee || 0), 0);
+      const pendingSum = records.filter(r => r.status === 'Fee Pending').reduce((s, r) => s + Number(r.fee || 0), 0);
+
+      document.getElementById('navPendingBadge').textContent = inquiries.length;
+      document.getElementById('kpiEnrolled').textContent = enrolled.length;
+      document.getElementById('kpiInquiries').textContent = inquiries.length;
+      document.getElementById('kpiCollected').textContent = formatINR(paidSum);
+      document.getElementById('kpiPending').textContent = formatINR(pendingSum);
+    }
+
+    // Dashboard Filter & Search
+    function setDashFilter(status) {
+      currentFilter = status;
+      document.querySelectorAll('.dash-filter-pill').forEach(pill => {
+        if (pill.dataset.filter === status) {
+          pill.classList.add('bg-slate-900', 'text-white', 'font-bold');
+          pill.classList.remove('bg-slate-100', 'text-slate-600', 'font-semibold');
+        } else {
+          pill.classList.remove('bg-slate-900', 'text-white', 'font-bold');
+          pill.classList.add('bg-slate-100', 'text-slate-600', 'font-semibold');
+        }
+      });
+      renderDashboard();
+    }
+
+    document.getElementById('dashSearch').addEventListener('input', (e) => {
+      currentSearch = e.target.value.toLowerCase().trim();
+      renderDashboard();
+    });
+
+    // 1-Click Dashboard Row Actions
+    function enrollStudent(id) {
+      const rec = records.find(r => r.id === id);
+      if (!rec) return;
+      rec.status = 'Active (Paid)';
+      saveRecords();
+      renderDashboard();
+      showToast(`${rec.name} enrolled as Active (Paid) student!`);
+    }
+
+    function toggleFeeStatus(id) {
+      const rec = records.find(r => r.id === id);
+      if (!rec) return;
+      rec.status = rec.status === 'Active (Paid)' ? 'Fee Pending' : 'Active (Paid)';
+      saveRecords();
+      renderDashboard();
+      showToast(`${rec.name} marked as ${rec.status}`);
+    }
+
+    function sendSmartWhatsApp(id) {
+      const rec = records.find(r => r.id === id);
+      if (!rec) return;
+      const phone = cleanPhoneForWA(rec.phone);
+      let msg = '';
+
+      if (rec.status === 'Demo Inquiry') {
+        msg = `Namaste ${rec.name} ji! Apex Career Academy (New Delhi) se baat kar rahe hain. Aapki "${rec.course}" (${rec.batch}) ki Free Demo Class kal scheduled hai. Please 10 minute pehle pahunch jaiyega!`;
+      } else if (rec.status === 'Fee Pending') {
+        msg = `Namaste ${rec.name} ji! Apex Career Academy ki taraf se polite reminder: Aapki "${rec.course}" ki monthly fee (${formatINR(rec.fee)}) is mahine ke liye pending hai. Please counter ya UPI par submit karwa dijiyega. Dhanyavaad!`;
+      } else {
+        msg = `Namaste ${rec.name} ji! Apex Career Academy mein aapka swagat hai. Aapki "${rec.course}" (${rec.batch}) ki monthly fee (${formatINR(rec.fee)}) receive ho chuki hai. All the best for your studies! 📚`;
+      }
+
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    }
+
+    function deleteRecord(id) {
+      const rec = records.find(r => r.id === id);
+      if (!rec) return;
+      records = records.filter(r => r.id !== id);
+      saveRecords();
+      renderDashboard();
+      showToast(`Deleted record for ${rec.name}`);
+    }
+
+    function resetDemoData() {
+      records = JSON.parse(JSON.stringify(DEFAULT_RECORDS));
+      saveRecords();
+      setDashFilter('All');
+      document.getElementById('dashSearch').value = '';
+      currentSearch = '';
+      renderDashboard();
+      showToast('Demo data restored to default 6 records.');
+    }
+
+    // Render Dashboard Table
+    function renderDashboard() {
+      updateBadgesAndKPIs();
+
+      const filtered = records.filter(r => {
+        const matchStatus = currentFilter === 'All' || r.status === currentFilter;
+        const matchQuery = !currentSearch || r.name.toLowerCase().includes(currentSearch) || r.phone.toLowerCase().includes(currentSearch);
+        return matchStatus && matchQuery;
+      });
+
+      const tbody = document.getElementById('recordsTableBody');
+      const emptyBox = document.getElementById('recordsEmptyState');
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '';
+        emptyBox.classList.remove('hidden');
+        return;
+      }
+
+      emptyBox.classList.add('hidden');
+      tbody.innerHTML = filtered.map(r => {
+        const badgeCls = r.status === 'Active (Paid)'
+          ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+          : r.status === 'Fee Pending'
+            ? 'bg-rose-50 text-rose-700 border-rose-200'
+            : 'bg-amber-50 text-amber-700 border-amber-200';
+
+        const actionBtn = r.status === 'Demo Inquiry'
+          ? `<button onclick="enrollStudent('${r.id}')" class="px-3 py-1.5 rounded-lg bg-[#1E3A8A] hover:bg-blue-900 text-white text-xs font-bold transition">Enroll Student</button>`
+          : r.status === 'Fee Pending'
+            ? `<button onclick="toggleFeeStatus('${r.id}')" class="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">Mark Paid</button>`
+            : `<button onclick="toggleFeeStatus('${r.id}')" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold transition">Mark Pending</button>`;
+
+        return `
+          <tr class="hover:bg-slate-50 transition">
+            <td class="py-3.5 px-5">
+              <div class="font-bold text-slate-900">${escapeHTML(r.name)}</div>
+              <div class="text-xs text-slate-500 font-mono">${escapeHTML(r.phone)}</div>
+            </td>
+            <td class="py-3.5 px-4">
+              <div class="font-semibold text-slate-800 text-xs sm:text-sm">${escapeHTML(r.course)}</div>
+              <div class="text-xs text-slate-500">${escapeHTML(r.batch)}</div>
+            </td>
+            <td class="py-3.5 px-4 font-bold text-slate-900">${formatINR(r.fee)}</td>
+            <td class="py-3.5 px-4">
+              <span class="inline-flex px-2.5 py-1 rounded-lg text-xs font-bold border ${badgeCls}">
+                ${escapeHTML(r.status)}
+              </span>
+            </td>
+            <td class="py-3.5 px-5 text-right">
+              <div class="inline-flex items-center justify-end gap-2">
+                ${actionBtn}
+                <button onclick="sendSmartWhatsApp('${r.id}')" class="px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold transition">
+                  WhatsApp
+                </button>
+                <button onclick="deleteRecord('${r.id}')" title="Delete" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition">
+                  ✕
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Add Record Modal
+    const addModal = document.getElementById('addRecordModal');
+    function openAddRecordModal() {
+      addModal.classList.remove('hidden');
+      addModal.classList.add('flex');
+      document.getElementById('recName').focus();
+    }
+    function closeAddRecordModal() {
+      addModal.classList.add('hidden');
+      addModal.classList.remove('flex');
+    }
+    addModal.addEventListener('click', (e) => {
+      if (e.target === addModal) closeAddRecordModal();
+    });
+
+    document.getElementById('addRecordForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('recName').value.trim();
+      const phone = document.getElementById('recPhone').value.trim();
+      const [course, feeStr] = document.getElementById('recCourse').value.split('|');
+      const batch = document.getElementById('recBatch').value;
+      const status = document.getElementById('recStatus').value;
+      if (!name || !phone) return;
+
+      records.unshift({
+        id: 'st-' + Date.now(),
+        name,
+        phone,
+        course,
+        batch,
+        fee: Number(feeStr),
+        status
+      });
+      saveRecords();
+      e.target.reset();
+      closeAddRecordModal();
+      renderDashboard();
+      showToast(`Added ${name} (${status})!`);
+    });
+
+    // Initialize Application
+    loadRecords();
+    updateBadgesAndKPIs();
+
+    // Support direct owner bookmark URL (e.g., yoursite.com/#owner)
+    if (window.location.hash === '#owner') {
+      requestOwnerDashboard();
+    }
+  </script>
+</body>
+</html>
